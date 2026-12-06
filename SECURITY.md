@@ -12,4 +12,4 @@ Include the affected component, reproduction conditions, impact, and any safe mi
 
 ## Sensitive data
 
-This repository must never contain live API keys, SIP credentials, OAuth tokens, caller information, recordings, transcripts, production databases, logs, or backups. If any such value is committed, revoke it first; deleting it from the latest commit is insufficient because Git history and clones may retain it.
+This repository must never contain live API keys, SIP credentials, OAuth tokens, caller information, recordings, transcripts, production databases, logs, or backups. If any such value is committed, revoke it first; deleting it from the latest commit is insufficient because Git history and clones may retain it
